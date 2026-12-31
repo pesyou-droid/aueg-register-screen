@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aueg-register-screen",
+  "version": "0.1.0",
+  "description": "Screen German temporary agency suppliers against the Federal Employment Agency's public permit-holder list; distinguish evidence from legal status.｜德国劳务派遣许可名录独立筛查，区分初步证据与法定许可状态。",
+  "author": {
+    "name": "pesyou-droid"
+  },
+  "license": "MIT",
+  "keywords": [
+    "AÜG",
+    "Arbeitnehmerüberlassung",
+    "Germany",
+    "due-diligence",
+    "OSINT",
+    "MCP"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AÜG Register Screen｜劳务派遣许可筛查",
+        "shortDescription": "AÜG screening｜劳务派遣许可筛查",
+        "longDescription": "Search the official German public list of temporary agency permit holders, compare legal names and addresses, and generate auditable preliminary results. Absence, ambiguity, and source errors require human verification. No legal verdict or supplier approval.｜检索德国官方许可持有人名录，按法人名称及地址匹配并保留证据；未命中、歧义或来源异常须人工核实，不替代主管机关确认。",
+        "developerName": "pesyou-droid",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "assets/icon.svg",
+        "composerIcon": "assets/icon.svg",
+        "defaultPrompt": [
+          "核查德国劳务派遣供应商的官方名录记录。",
+          "Screen a German temporary agency by legal name and address."
+        ]
+      }
+    }
+  }
+}
