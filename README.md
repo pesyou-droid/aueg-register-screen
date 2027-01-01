@@ -156,3 +156,7 @@ python3 -m unittest discover -s tests -v
 - [德国劳务派遣法（AÜG）](https://www.gesetze-im-internet.de/a_g/)
 
 当前版本：0.1.0。欢迎通过 Issues 和 Pull Requests 贡献。工具提供风险筛查信息，不替代主管机关确认或专业法律判断。
+
+## Glama
+
+Listed on [Glama MCP servers](https://glama.ai/mcp/servers/pesyou-droid/aueg-register-screen) — browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
